@@ -110,20 +110,3 @@ SELECT
     source_updated_at_utc,
     FALSE AS is_unknown_customer
 FROM resolved_customers
-
-UNION ALL
-
-SELECT
-    'N/A' AS customer_key,
-    'N/A' AS client_id,
-    'N/A' AS account_id,
-    'N/A' AS customer_name,
-    'N/A' AS account_type,
-    'N/A' AS industry,
-    'N/A' AS customer_tier,
-    'N/A' AS primary_city,
-    CAST(NULL AS BOOLEAN) AS is_fulfillment_client,
-    CAST(NULL AS DECIMAL(18, 2)) AS contracted_monthly_volume,
-    'N/A' AS contract_type,
-    CAST(NULL AS TIMESTAMP) AS source_updated_at_utc,
-    TRUE AS is_unknown_customer

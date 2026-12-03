@@ -66,22 +66,3 @@ SELECT
     FALSE AS is_unknown_driver
 FROM worker_source w
 LEFT JOIN employee_one e ON e.onfleet_worker_id = w.worker_id
-
-UNION ALL
-
-SELECT
-    'N/A' AS driver_key,
-    'N/A' AS worker_id,
-    'Unknown Driver' AS driver_name,
-    'Unknown Driver' AS driver_display_name,
-    'N/A' AS onfleet_employment_type,
-    CAST(NULL AS STRING) AS gusto_employee_uuid,
-    'N/A' AS gusto_employment_status,
-    CAST(NULL AS DATE) AS gusto_hire_date,
-    CAST(NULL AS DATE) AS gusto_termination_date,
-    'N/A' AS gusto_department,
-    'N/A' AS gusto_job_title,
-    CAST(NULL AS BOOLEAN) AS is_gusto_driver,
-    CAST(NULL AS BOOLEAN) AS current_on_duty,
-    FALSE AS has_gusto_employee_match,
-    TRUE AS is_unknown_driver

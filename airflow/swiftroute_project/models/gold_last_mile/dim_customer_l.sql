@@ -48,22 +48,3 @@ SELECT
     number_of_employees,
     FALSE AS is_unknown_customer
 FROM account_source
-
-UNION ALL
-
-SELECT
-    'N/A' AS customer_key,
-    'N/A' AS account_id,
-    'N/A' AS source_account_id,
-    'N/A' AS client_id,
-    'Unknown Customer' AS customer_name,
-    'N/A' AS account_type,
-    'N/A' AS industry,
-    'N/A' AS account_tier,
-    'N/A' AS primary_city,
-    'N/A' AS account_contract_type,
-    CAST(NULL AS BOOLEAN) AS is_fulfillment_client,
-    CAST(NULL AS INT) AS net_payment_terms,
-    CAST(NULL AS DECIMAL(18, 2)) AS annual_revenue,
-    CAST(NULL AS INT) AS number_of_employees,
-    TRUE AS is_unknown_customer

@@ -43,16 +43,3 @@ SELECT
     (service_key = 'distribution_run') AS is_distribution_service,
     FALSE AS is_unknown_service
 FROM service_rows
-
-UNION ALL
-
-SELECT
-    'N/A' AS service_key,
-    'N/A' AS service_type,
-    'Unknown Service' AS service_name,
-    'OTHER' AS service_group,
-    CAST(NULL AS BOOLEAN) AS is_same_day_service,
-    CAST(NULL AS BOOLEAN) AS is_next_day_service,
-    CAST(NULL AS BOOLEAN) AS is_scheduled_service,
-    CAST(NULL AS BOOLEAN) AS is_distribution_service,
-    TRUE AS is_unknown_service

@@ -26,11 +26,3 @@ SELECT
     zone_key AS zone_label,
     FALSE AS is_unknown_zone
 FROM zone_rows
-
-UNION ALL
-
-SELECT
-    'N/A' AS zone_key,
-    'N/A' AS zone_id,
-    'Unknown Zone' AS zone_label,
-    TRUE AS is_unknown_zone

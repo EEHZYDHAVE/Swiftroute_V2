@@ -42,13 +42,3 @@ SELECT
     CONCAT(city_name, ', ', state_or_region, ', ', country) AS city_label,
     FALSE AS is_unknown_city
 FROM city_rows
-
-UNION ALL
-
-SELECT
-    'N/A' AS city_key,
-    'Unknown City' AS city_name,
-    'N/A' AS state_or_region,
-    'N/A' AS country,
-    'Unknown City' AS city_label,
-    TRUE AS is_unknown_city

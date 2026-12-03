@@ -109,23 +109,3 @@ SELECT
     product_source_updated_at_utc,
     FALSE AS is_unknown_product
 FROM resolved_products
-
-UNION ALL
-
-SELECT
-    'N/A' AS product_key,
-    'N/A' AS stock_item_id,
-    'N/A' AS source_stock_item_id,
-    'N/A' AS sku,
-    'N/A' AS item_number,
-    'N/A' AS barcode_number,
-    'N/A' AS product_name,
-    'N/A' AS product_category,
-    'N/A' AS product_package_group,
-    CAST(NULL AS DECIMAL(18, 4)) AS product_weight,
-    CAST(NULL AS DECIMAL(18, 4)) AS product_width,
-    CAST(NULL AS DECIMAL(18, 4)) AS product_height,
-    CAST(NULL AS DECIMAL(18, 4)) AS product_depth,
-    CAST(NULL AS TIMESTAMP) AS product_created_at_utc,
-    CAST(NULL AS TIMESTAMP) AS product_source_updated_at_utc,
-    TRUE AS is_unknown_product

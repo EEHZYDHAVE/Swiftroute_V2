@@ -29,11 +29,3 @@ SELECT
     warehouse_location_name AS source_location_label,
     FALSE AS is_unknown_warehouse
 FROM locations
-
-UNION ALL
-
-SELECT
-    'N/A' AS warehouse_key,
-    'N/A' AS warehouse_location_name,
-    'N/A' AS source_location_label,
-    TRUE AS is_unknown_warehouse
