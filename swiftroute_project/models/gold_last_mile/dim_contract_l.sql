@@ -58,27 +58,3 @@ SELECT
     is_orphaned_contract,
     FALSE AS is_unknown_contract
 FROM contract_source
-
-UNION ALL
-
-SELECT
-    'N/A' AS contract_key,
-    'N/A' AS source_contract_id,
-    'N/A' AS account_id,
-    'N/A' AS client_id,
-    'Unknown Customer' AS customer_name,
-    'N/A' AS contract_status,
-    CAST(NULL AS DATE) AS start_date,
-    CAST(NULL AS DATE) AS end_date,
-    CAST(NULL AS DATE) AS signed_date,
-    'N/A' AS contract_type,
-    CAST(NULL AS INT) AS contract_term_months,
-    CAST(NULL AS BIGINT) AS committed_monthly_volume,
-    CAST(NULL AS DECIMAL(8, 4)) AS discount_rate,
-    CAST(NULL AS INT) AS net_payment_terms,
-    CAST(NULL AS BOOLEAN) AS auto_renewal,
-    CAST(NULL AS INT) AS termination_notice_days,
-    'N/A' AS primary_city,
-    'N/A' AS account_tier,
-    CAST(NULL AS BOOLEAN) AS is_orphaned_contract,
-    TRUE AS is_unknown_contract

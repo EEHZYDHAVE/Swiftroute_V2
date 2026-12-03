@@ -59,21 +59,3 @@ SELECT
     source_updated_at_utc,
     FALSE AS is_unknown_contract
 FROM contracts_one_row
-
-UNION ALL
-
-SELECT
-    'N/A' AS contract_key,
-    'N/A' AS contract_id,
-    'N/A' AS client_id,
-    'N/A' AS contract_status,
-    CAST(NULL AS DATE) AS contract_start_date,
-    CAST(NULL AS DATE) AS contract_end_date,
-    CAST(NULL AS DATE) AS contract_signed_date,
-    'N/A' AS contract_type,
-    CAST(NULL AS DECIMAL(18, 2)) AS committed_monthly_volume,
-    CAST(NULL AS DECIMAL(18, 6)) AS discount_rate,
-    CAST(NULL AS INT) AS net_payment_terms_days,
-    'N/A' AS primary_city,
-    CAST(NULL AS TIMESTAMP) AS source_updated_at_utc,
-    TRUE AS is_unknown_contract
